@@ -75,4 +75,16 @@ Kenapa saya memutuskan untuk membuat pull based infrastructure?karena saya ingin
 based yang tadinya push based,dan di sisi lain saya bosan karena terus menerus membuat push based infrastructure,yang terakhir saya ingin mengasah skill saya juga dengan menantang diri 
 saya mengenal hal baru atau teknologi baru
 
+### prerequisites
+Untuk syarat sebelum masuk ke projek ini ada beberapa kondisi yang harus di cek apakah sudah memenuhi atau belum
+- **K8S**      : Kubernetes sudah harus terinstall di kedua cluster
+- **LAPTOP 2** : Laptop sudah harus terinstall jenkins (Berperan sebagai Ci) dan Terrform
+- **WSL**      : Di wsll yang berjalan di laptop 1 sudah terinstall KVM/QEMU
+- **CLUSTER**  : 2 (Jakarta dan Bandung)
+- **NODE**     : 6 Node (masing-masing 3 node untuk setiap cluster)
+
+Untuk melihat full project dasar dari project ini itu silahkan baca [ini](https://rizkiyusupk.github.io/devops/kubernetes/linux/server/iac/infrastructure/kvm/) baca 
+sampai instalasi dari k8s selesai,lalu untuk scaling ke dua cluster baca di case studies [disini](https://rizkiyusupk.github.io/case-studies/scale-nodes/) baca sampai 
+proses provisioning cluster kedua selesai
+
 untuk full docs pembuatan ada [disini](https://rizkiyusupk.github.io/devops/clouds/linux/server/iac/infrastructure/pull-based1/)
