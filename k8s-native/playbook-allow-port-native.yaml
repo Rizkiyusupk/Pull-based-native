@@ -14,6 +14,12 @@
         rule: allow
         proto: udp
 
+    - name: allow port for port forward argocd
+      community.general.ufw:
+        port: 8888
+        rule: allow
+        proto: tcp
+
 - name: allow port
   hosts: workers
   become: yes
